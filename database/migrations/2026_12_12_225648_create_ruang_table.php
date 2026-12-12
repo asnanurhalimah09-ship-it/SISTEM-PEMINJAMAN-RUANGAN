@@ -9,9 +9,6 @@ return new class extends Migration {
     {
         Schema::create('ruang', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('kategori_id') // kolom relasi ke tabel kategori
-                ->constrained('kategori')
-                ->cascadeOnDelete();
             $table->string('nama_ruang', 150);
             $table->string('lokasi', 100);
             $table->unsignedInteger('kapasitas');
